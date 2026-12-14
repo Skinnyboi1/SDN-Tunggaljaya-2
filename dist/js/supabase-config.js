@@ -171,12 +171,9 @@ export const DEFAULT_SCHOOL_DATA = {
         { name: "YUNIDAR RIFA'ATUL MUKARROMAH, S.E.", nip: "-", position: "Bendahara & Staf TU", photo: "./uploads/teachers/YUNIDAR%20RIFA'ATUL%20MUKARROMAH,%20S.E.jpeg", order: 12 }
     ],
     facilities: [
-        { name: "Laboratorium Komputer & TIK", description: "Fasilitas perangkat komputer terkoneksi internet untuk pelatihan digital dan ANBK siswa.", image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=600&auto=format&fit=crop", icon: "fa-desktop" },
-        { name: "Perpustakaan Literasi Cerdas", description: "Koleksi buku cerita, ensiklopedia, dan buku pelajaran yang lengkap serta ruang baca yang nyaman.", image: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=600&auto=format&fit=crop", icon: "fa-book-open-reader" },
-        { name: "Ruang Kelas Multimedia", description: "Ruang kelas dilengkapi proyektor LCD dan audio interaktif untuk proses belajar mengajar.", image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=600&auto=format&fit=crop", icon: "fa-chalkboard" },
-        { name: "Lapangan Olahraga Serbaguna", description: "Area olahraga untuk kegiatan upacara bendera, senam bersama, futsal, voli, dan bulutangkis.", image: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=600&auto=format&fit=crop", icon: "fa-futbol" },
-        { name: "Kantin Sehat & Higenis", description: "Menyediakan makanan dan minuman sehat yang bersih dan terawasi untuk seluruh warga sekolah.", image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=600&auto=format&fit=crop", icon: "fa-utensils" },
-        { name: "Ruang UKS & Konseling", description: "Fasilitas pertolongan pertama pada kecelakaan/kesehatan serta konsultasi bimbingan siswa.", image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=600&auto=format&fit=crop", icon: "fa-heart-pulse" }
+        { name: "Ruang Kelas", description: "Ruang belajar yang bersih, nyaman, dan kondusif dengan pencahayaan serta ventilasi udara yang baik untuk kegiatan belajar mengajar.", image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=600&auto=format&fit=crop", icon: "fa-chalkboard" },
+        { name: "Lapangan Serbaguna", description: "Area outdoor untuk kegiatan upacara bendera, senam bersama, olahraga, dan berbagai aktivitas siswa.", image: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=600&auto=format&fit=crop", icon: "fa-futbol" },
+        { name: "Perpustakaan", description: "Koleksi buku cerita, ensiklopedia, dan buku pelajaran yang lengkap serta ruang baca yang nyaman.", image: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=600&auto=format&fit=crop", icon: "fa-book-open-reader" }
     ],
     posts: [
         {
@@ -198,24 +195,11 @@ export const DEFAULT_SCHOOL_DATA = {
             image: "https://images.unsplash.com/photo-1526976668912-1a811878dd37?q=80&w=800&auto=format&fit=crop",
             is_published: true,
             published_at: "2026-08-20T14:15:00Z"
-        },
-        {
-            title: "Peluncuran Program Literasi Digital & Extrakulikuler Coding untuk Kelas IV-VI",
-            slug: "peluncuran-program-literasi-digital-extrakulikuler-coding",
-            category: "Berita",
-            excerpt: "Mempersiapkan siswa menghadapi era teknologi dengan program pengenalan dasar komputer dan logika pemrograman visual.",
-            content: "<p>SDN Tunggaljaya 2 resmi meluncurkan kegiatan ekstrakulikuler baru yaitu <strong>Literasi Digital & Pengenalan Logika Coding Dasar</strong> yang ditujukan bagi siswa kelas IV, V, dan VI.</p><p>Program ini memanfaatkan fasilitas laboratorium komputer sekolah untuk melatih anak berpikir komputasional, kreatif, dan cerdas dalam memanfaatkan teknologi informasi secara positif.</p>",
-            image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop",
-            is_published: true,
-            published_at: "2026-08-18T10:00:00Z"
         }
     ],
     gallery: [
         { title: "Kegiatan Upacara Bendera Hari Senin", category: "Upacara", image: "./images/upacara_bendera.jpg" },
         { title: "Lomba Baris - Berbaris Tingkat Kelurahan", category: "Kegiatan", image: "./images/IMG_1162.jpg" },
-        { title: "Latihan Rutin Pramuka Penggalang", category: "Kegiatan", image: "https://images.unsplash.com/photo-1526976668912-1a811878dd37?q=80&w=600&auto=format&fit=crop" },
-        { title: "Pentas Seni & Kreasi Siswa Akhir Tahun", category: "Prestasi", image: "https://images.unsplash.com/photo-1460518451285-97b6aa326961?q=80&w=600&auto=format&fit=crop" },
-        { title: "Lomba Olahraga Sepakbola Antar Kelas", category: "Kegiatan", image: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=600&auto=format&fit=crop" },
-        { title: "Kerja Bakti Lingkungan Sekolah Hijau", category: "Kegiatan", image: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=600&auto=format&fit=crop" }
+        { title: "Kegiatan Apel & Kebersamaan Siswa di Halaman Sekolah", category: "Kegiatan", image: "./images/IMG_2308.jpg" }
     ]
 };

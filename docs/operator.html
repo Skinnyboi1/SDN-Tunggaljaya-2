@@ -54,6 +54,17 @@
                     },
                     fontFamily: {
                         sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '2px',
+                        DEFAULT: '2px',
+                        md: '2px',
+                        lg: '2px',
+                        xl: '2px',
+                        '2xl': '2px',
+                        '3xl': '2px',
+                        full: '2px',
                     }
                 }
             }
@@ -65,7 +76,7 @@
     <!-- MOBILE HEADER -->
     <div class="md:hidden bg-[#3b2116] text-[#f5e5da] border-b border-[#6d4330] px-4 py-3 flex items-center justify-between sticky top-0 z-40 shadow-md">
         <div class="flex items-center gap-2.5">
-            <div class="w-8 h-8 rounded-lg bg-secondary flex items-center justify-center p-1 shadow border border-secondary-600">
+            <div class="w-8 h-8 rounded-[2px] bg-secondary flex items-center justify-center p-1 shadow border border-secondary-600">
                 <img src="./images/logo.png" alt="Logo SDN Tunggaljaya 2" class="w-full h-full object-contain">
             </div>
             <div>
@@ -74,7 +85,7 @@
             </div>
         </div>
 
-        <button id="mobile-sidebar-toggle" type="button" class="p-2 rounded-xl bg-[#2a170f] text-primary hover:text-white border border-[#6d4330] focus:outline-none">
+        <button id="mobile-sidebar-toggle" type="button" class="p-2 rounded-[2px] bg-[#2a170f] text-primary hover:text-white border border-[#6d4330] focus:outline-none">
             <i class="fa-solid fa-bars text-lg"></i>
         </button>
     </div>
@@ -88,7 +99,7 @@
             <!-- Brand header -->
             <div class="h-20 flex items-center justify-between px-6 bg-[#2a170f] border-b border-[#6d4330]">
                 <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center p-1 shadow-lg border border-secondary-600">
+                    <div class="w-10 h-10 rounded-[2px] bg-secondary flex items-center justify-center p-1 shadow-lg border border-secondary-600">
                         <img src="./images/logo.png" alt="Logo SDN Tunggaljaya 2" class="w-full h-full object-contain">
                     </div>
                     <div>
@@ -102,15 +113,15 @@
             </div>
 
             <!-- Operator Status Card -->
-            <div class="p-4 mx-3 my-4 bg-[#2a170f] rounded-2xl border border-[#6d4330] space-y-2">
+            <div class="p-4 mx-3 my-4 bg-[#2a170f] rounded-[2px] border border-[#6d4330] space-y-2">
                 <div class="flex items-center gap-3">
-                    <div class="w-9 h-9 rounded-xl bg-emerald-600/30 text-emerald-300 flex items-center justify-center text-sm font-bold border border-emerald-500/40 shrink-0">
+                    <div class="w-9 h-9 rounded-[2px] bg-emerald-600/30 text-emerald-300 flex items-center justify-center text-sm font-bold border border-emerald-500/40 shrink-0">
                         <i class="fa-solid fa-database"></i>
                     </div>
                     <div class="min-w-0">
                         <div class="text-xs font-bold text-white truncate" id="operator-email-display">Memuat Sesi...</div>
                         <div class="text-[10px] text-emerald-300 flex items-center gap-1 font-medium">
-                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Supabase Connected
+                            <span class="w-1.5 h-1.5 rounded-[2px] bg-emerald-400 animate-pulse"></span> Supabase Connected
                         </div>
                     </div>
                 </div>
@@ -118,27 +129,27 @@
 
             <!-- Navigation Links (Tabs) -->
             <nav class="px-3 space-y-1.5 text-xs font-semibold" id="nav-tabs">
-                <button type="button" data-tab="dashboard" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition text-slate-950 font-extrabold bg-primary shadow-sm">
+                <button type="button" data-tab="dashboard" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[2px] transition text-slate-950 font-extrabold bg-primary shadow-sm">
                     <i class="fa-solid fa-chart-pie w-5 text-center text-sm"></i> Dashboard
                 </button>
 
-                <button type="button" data-tab="profile" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition text-primary hover:text-white hover:bg-[#6d4330]">
+                <button type="button" data-tab="profile" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[2px] transition text-primary hover:text-white hover:bg-[#6d4330]">
                     <i class="fa-solid fa-school w-5 text-center text-sm"></i> Profil Sekolah
                 </button>
 
-                <button type="button" data-tab="teachers" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition text-primary hover:text-white hover:bg-[#6d4330]">
+                <button type="button" data-tab="teachers" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[2px] transition text-primary hover:text-white hover:bg-[#6d4330]">
                     <i class="fa-solid fa-chalkboard-user w-5 text-center text-sm"></i> Guru & Tenaga Kerja
                 </button>
 
-                <button type="button" data-tab="facilities" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition text-primary hover:text-white hover:bg-[#6d4330]">
+                <button type="button" data-tab="facilities" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[2px] transition text-primary hover:text-white hover:bg-[#6d4330]">
                     <i class="fa-solid fa-building-user w-5 text-center text-sm"></i> Fasilitas Sekolah
                 </button>
 
-                <button type="button" data-tab="posts" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition text-primary hover:text-white hover:bg-[#6d4330]">
+                <button type="button" data-tab="posts" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[2px] transition text-primary hover:text-white hover:bg-[#6d4330]">
                     <i class="fa-solid fa-newspaper w-5 text-center text-sm"></i> Berita & PPDB
                 </button>
 
-                <button type="button" data-tab="gallery" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition text-primary hover:text-white hover:bg-[#6d4330]">
+                <button type="button" data-tab="gallery" class="nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[2px] transition text-primary hover:text-white hover:bg-[#6d4330]">
                     <i class="fa-solid fa-images w-5 text-center text-sm"></i> Galeri Dokumentasi
                 </button>
             </nav>
@@ -146,15 +157,15 @@
 
         <!-- Footer Actions -->
         <div class="p-4 border-t border-[#6d4330] space-y-2">
-            <button type="button" onclick="openSupabaseSettingsModal()" class="w-full py-2 px-3 rounded-xl bg-[#2a170f] hover:bg-[#6d4330] text-primary text-xs font-bold transition flex items-center justify-center gap-2 border border-[#6d4330]">
+            <button type="button" onclick="openSupabaseSettingsModal()" class="w-full py-2 px-3 rounded-[2px] bg-[#2a170f] hover:bg-[#6d4330] text-primary text-xs font-bold transition flex items-center justify-center gap-2 border border-[#6d4330]">
                 <i class="fa-solid fa-gear text-secondary"></i> Pengaturan Supabase
             </button>
 
-            <a href="./" target="_blank" class="w-full py-2 px-3 rounded-xl bg-[#2a170f] hover:bg-[#6d4330] text-primary text-xs font-bold transition flex items-center justify-center gap-2">
+            <a href="./" target="_blank" class="w-full py-2 px-3 rounded-[2px] bg-[#2a170f] hover:bg-[#6d4330] text-primary text-xs font-bold transition flex items-center justify-center gap-2">
                 <i class="fa-solid fa-eye text-secondary"></i> Lihat Website Publik
             </a>
             
-            <button type="button" id="logout-btn" class="w-full py-2 px-3 rounded-xl bg-rose-500/20 hover:bg-rose-500 text-rose-300 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2 border border-rose-500/30 cursor-pointer">
+            <button type="button" id="logout-btn" class="w-full py-2 px-3 rounded-[2px] bg-rose-500/20 hover:bg-rose-500 text-rose-300 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2 border border-rose-500/30 cursor-pointer">
                 <i class="fa-solid fa-right-from-bracket"></i> Keluar / Logout
             </button>
         </div>
@@ -171,10 +182,10 @@
             </div>
 
             <div class="flex items-center gap-2.5">
-                <button type="button" id="save-changes-btn" class="px-3.5 py-2 rounded-xl bg-primary hover:bg-primary-200 text-slate-950 text-xs font-extrabold transition flex items-center gap-2 shadow-md cursor-pointer" title="Simpan perubahan ke Supabase dan Website Utama">
+                <button type="button" id="save-changes-btn" class="px-3.5 py-2 rounded-[2px] bg-primary hover:bg-primary-200 text-slate-950 text-xs font-extrabold transition flex items-center gap-2 shadow-md cursor-pointer" title="Simpan perubahan ke Supabase dan Website Utama">
                     <i class="fa-solid fa-floppy-disk text-secondary"></i> <span class="hidden sm:inline">Simpan Perubahan</span><span class="sm:hidden">Simpan</span>
                 </button>
-                <a href="./" target="_blank" class="px-3.5 py-2 rounded-xl bg-[#3b2116] hover:bg-[#2a170f] text-primary text-xs font-bold transition flex items-center gap-2 border border-[#6d4330] shadow-sm">
+                <a href="./" target="_blank" class="px-3.5 py-2 rounded-[2px] bg-[#3b2116] hover:bg-[#2a170f] text-primary text-xs font-bold transition flex items-center gap-2 border border-[#6d4330] shadow-sm">
                     <i class="fa-solid fa-globe text-secondary"></i> View Website
                 </a>
             </div>
@@ -189,60 +200,60 @@
             <!-- ================= TAB 1: DASHBOARD ================= -->
             <div id="tab-dashboard" class="tab-content space-y-6">
                 <!-- Sync Alert Banner if DB is fresh -->
-                <div id="sync-banner" class="hidden bg-gradient-to-r from-[#2a170f] via-[#3b2116] to-[#6d4330] p-5 rounded-2xl border border-[#9e6f54] shadow-xl text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <div id="sync-banner" class="hidden bg-gradient-to-r from-[#2a170f] via-[#3b2116] to-[#6d4330] p-5 rounded-[2px] border border-[#9e6f54] shadow-xl text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                     <div class="space-y-1">
                         <h3 class="font-extrabold text-sm sm:text-base flex items-center gap-2 text-white">
                             <i class="fa-solid fa-sparkles text-primary"></i> Inisialisasi Database Supabase Pertama Kali
                         </h3>
                         <p class="text-xs text-primary-100">Database Supabase Anda masih kosong. Klik tombol di samping untuk memuat profil sekolah, 12 guru, fasilitas, dan berita bawaan dalam 2 detik.</p>
                     </div>
-                    <button type="button" id="seed-action-btn" class="px-4 py-2.5 rounded-xl bg-primary text-slate-950 font-extrabold text-xs shrink-0 shadow hover:bg-primary-200 transition cursor-pointer">
+                    <button type="button" id="seed-action-btn" class="px-4 py-2.5 rounded-[2px] bg-primary text-slate-950 font-extrabold text-xs shrink-0 shadow hover:bg-primary-200 transition cursor-pointer">
                         🚀 Muat Data Bawaan Sekarang
                     </button>
                 </div>
 
                 <!-- Stat Cards -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-                    <div class="bg-secondary p-5 rounded-2xl border border-[#9e6f54] shadow-md flex items-center justify-between text-white">
+                    <div class="bg-secondary p-5 rounded-[2px] border border-[#9e6f54] shadow-md flex items-center justify-between text-white">
                         <div>
                             <div class="text-xs font-semibold text-primary">Tenaga Pendidik</div>
                             <div class="text-2xl font-extrabold mt-1 text-white" id="stat-teachers">0</div>
                             <div class="text-[10px] text-primary-200 mt-1">Guru & Staf Terdaftar</div>
                         </div>
-                        <div class="w-12 h-12 rounded-xl bg-[#9e6f54] flex items-center justify-center text-primary text-xl border border-[#835841]">
+                        <div class="w-12 h-12 rounded-[2px] bg-[#9e6f54] flex items-center justify-center text-primary text-xl border border-[#835841]">
                             <i class="fa-solid fa-chalkboard-user"></i>
                         </div>
                     </div>
 
-                    <div class="bg-secondary p-5 rounded-2xl border border-[#9e6f54] shadow-md flex items-center justify-between text-white">
+                    <div class="bg-secondary p-5 rounded-[2px] border border-[#9e6f54] shadow-md flex items-center justify-between text-white">
                         <div>
                             <div class="text-xs font-semibold text-primary">Fasilitas Sekolah</div>
                             <div class="text-2xl font-extrabold mt-1 text-white" id="stat-facilities">0</div>
                             <div class="text-[10px] text-primary-200 mt-1">Sarana Penunjang</div>
                         </div>
-                        <div class="w-12 h-12 rounded-xl bg-[#9e6f54] flex items-center justify-center text-primary text-xl border border-[#835841]">
+                        <div class="w-12 h-12 rounded-[2px] bg-[#9e6f54] flex items-center justify-center text-primary text-xl border border-[#835841]">
                             <i class="fa-solid fa-building-user"></i>
                         </div>
                     </div>
 
-                    <div class="bg-secondary p-5 rounded-2xl border border-[#9e6f54] shadow-md flex items-center justify-between text-white">
+                    <div class="bg-secondary p-5 rounded-[2px] border border-[#9e6f54] shadow-md flex items-center justify-between text-white">
                         <div>
                             <div class="text-xs font-semibold text-primary">Berita & Artikel</div>
                             <div class="text-2xl font-extrabold mt-1 text-white" id="stat-posts">0</div>
                             <div class="text-[10px] text-primary-200 mt-1">Informasi Terpublikasi</div>
                         </div>
-                        <div class="w-12 h-12 rounded-xl bg-[#9e6f54] flex items-center justify-center text-primary text-xl border border-[#835841]">
+                        <div class="w-12 h-12 rounded-[2px] bg-[#9e6f54] flex items-center justify-center text-primary text-xl border border-[#835841]">
                             <i class="fa-solid fa-newspaper"></i>
                         </div>
                     </div>
 
-                    <div class="bg-secondary p-5 rounded-2xl border border-[#9e6f54] shadow-md flex items-center justify-between text-white">
+                    <div class="bg-secondary p-5 rounded-[2px] border border-[#9e6f54] shadow-md flex items-center justify-between text-white">
                         <div>
                             <div class="text-xs font-semibold text-primary">Galeri Foto</div>
                             <div class="text-2xl font-extrabold mt-1 text-white" id="stat-gallery">0</div>
                             <div class="text-[10px] text-primary-200 mt-1">Dokumentasi Kegiatan</div>
                         </div>
-                        <div class="w-12 h-12 rounded-xl bg-[#9e6f54] flex items-center justify-center text-primary text-xl border border-[#835841]">
+                        <div class="w-12 h-12 rounded-[2px] bg-[#9e6f54] flex items-center justify-center text-primary text-xl border border-[#835841]">
                             <i class="fa-solid fa-images"></i>
                         </div>
                     </div>
@@ -250,7 +261,7 @@
 
                 <!-- Dashboard Details Grid -->
                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                    <div class="lg:col-span-2 bg-secondary p-6 rounded-2xl border border-[#9e6f54] shadow-md text-white space-y-4">
+                    <div class="lg:col-span-2 bg-secondary p-6 rounded-[2px] border border-[#9e6f54] shadow-md text-white space-y-4">
                         <div class="flex items-center justify-between border-b border-[#9e6f54] pb-3">
                             <h3 class="font-extrabold text-base flex items-center gap-2">
                                 <i class="fa-solid fa-school text-primary"></i> Ringkasan Profil Sekolah
@@ -261,31 +272,31 @@
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-                            <div class="p-3.5 bg-[#9e6f54] rounded-xl border border-[#835841]">
+                            <div class="p-3.5 bg-[#9e6f54] rounded-[2px] border border-[#835841]">
                                 <div class="text-primary-200 font-semibold text-[11px]">Nama Sekolah</div>
                                 <div class="font-extrabold text-white text-sm mt-0.5" id="dash-school-name">SD N TUNGGALJAYA 2</div>
                             </div>
-                            <div class="p-3.5 bg-[#9e6f54] rounded-xl border border-[#835841]">
+                            <div class="p-3.5 bg-[#9e6f54] rounded-[2px] border border-[#835841]">
                                 <div class="text-primary-200 font-semibold text-[11px]">NPSN & Akreditasi</div>
                                 <div class="font-bold text-white mt-0.5" id="dash-school-npsn">20600476 (Akreditasi B)</div>
                             </div>
-                            <div class="p-3.5 bg-[#9e6f54] rounded-xl border border-[#835841]">
+                            <div class="p-3.5 bg-[#9e6f54] rounded-[2px] border border-[#835841]">
                                 <div class="text-primary-200 font-semibold text-[11px]">Kontak & Email</div>
                                 <div class="font-bold text-white mt-0.5" id="dash-school-contact">(0253) 8812-901</div>
                             </div>
-                            <div class="p-3.5 bg-[#9e6f54] rounded-xl border border-[#835841]">
+                            <div class="p-3.5 bg-[#9e6f54] rounded-[2px] border border-[#835841]">
                                 <div class="text-primary-200 font-semibold text-[11px]">Statistik Siswa</div>
                                 <div class="font-bold text-white mt-0.5" id="dash-school-students">185 Siswa / 6 Rombel</div>
                             </div>
                         </div>
 
-                        <div class="p-4 bg-[#9e6f54] rounded-xl border border-[#835841]">
+                        <div class="p-4 bg-[#9e6f54] rounded-[2px] border border-[#835841]">
                             <div class="text-primary-200 font-semibold text-[11px]">Visi Utama</div>
                             <p class="font-medium text-white italic text-xs mt-1" id="dash-school-vision">"Terwujudnya Peserta Didik yang Beriman, Bertaqwa, Berkarakter Luhur, Unggul dalam Prestasi, dan Berwawasan Lingkungan."</p>
                         </div>
                     </div>
 
-                    <div class="bg-secondary p-6 rounded-2xl border border-[#9e6f54] shadow-md text-white space-y-4">
+                    <div class="bg-secondary p-6 rounded-[2px] border border-[#9e6f54] shadow-md text-white space-y-4">
                         <div class="flex items-center justify-between border-b border-[#9e6f54] pb-3">
                             <h3 class="font-extrabold text-base flex items-center gap-2">
                                 <i class="fa-solid fa-newspaper text-primary"></i> Berita Terbaru
@@ -304,7 +315,7 @@
 
             <!-- ================= TAB 2: PROFILE ================= -->
             <div id="tab-profile" class="tab-content hidden space-y-6">
-                <div class="bg-secondary p-6 rounded-2xl border border-[#9e6f54] shadow-md text-white">
+                <div class="bg-secondary p-6 rounded-[2px] border border-[#9e6f54] shadow-md text-white">
                     <form id="form-profile" class="space-y-5">
                         <div class="border-b border-[#9e6f54] pb-3 flex items-center justify-between">
                             <div>
@@ -313,7 +324,7 @@
                                 </h3>
                                 <p class="text-xs text-primary-100 mt-0.5">Edit informasi dasar yang akan ditampilkan di landing page website utama.</p>
                             </div>
-                            <button type="submit" id="btn-save-profile" class="px-5 py-2.5 rounded-xl bg-primary text-slate-950 font-extrabold text-xs shadow hover:bg-primary-200 transition flex items-center gap-2 cursor-pointer">
+                            <button type="submit" id="btn-save-profile" class="px-5 py-2.5 rounded-[2px] bg-primary text-slate-950 font-extrabold text-xs shadow hover:bg-primary-200 transition flex items-center gap-2 cursor-pointer">
                                 <i class="fa-solid fa-floppy-disk text-secondary"></i> Simpan Perubahan Profil
                             </button>
                         </div>
@@ -321,68 +332,68 @@
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
                             <div>
                                 <label class="block font-bold text-white mb-1">Nama Sekolah</label>
-                                <input type="text" id="prof-name" required class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                                <input type="text" id="prof-name" required class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             </div>
                             <div>
                                 <label class="block font-bold text-white mb-1">NPSN</label>
-                                <input type="text" id="prof-npsn" required class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                                <input type="text" id="prof-npsn" required class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             </div>
                             <div>
                                 <label class="block font-bold text-white mb-1">Akreditasi</label>
-                                <input type="text" id="prof-akreditasi" required class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                                <input type="text" id="prof-akreditasi" required class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                             <div>
                                 <label class="block font-bold text-white mb-1">Visi Sekolah</label>
-                                <textarea id="prof-vision" rows="4" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
+                                <textarea id="prof-vision" rows="4" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
                             </div>
                             <div>
                                 <label class="block font-bold text-white mb-1">Misi Sekolah (Tulis 1 Misi Per Baris)</label>
-                                <textarea id="prof-mission" rows="4" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
+                                <textarea id="prof-mission" rows="4" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
                             </div>
                         </div>
 
                         <div class="text-xs">
                             <label class="block font-bold text-white mb-1">Sejarah / Sambutan Singkat</label>
-                            <textarea id="prof-history" rows="4" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
+                            <textarea id="prof-history" rows="4" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
                             <div>
                                 <label class="block font-bold text-white mb-1">Jumlah Siswa Aktif</label>
-                                <input type="number" id="prof-students" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                                <input type="number" id="prof-students" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             </div>
                             <div>
                                 <label class="block font-bold text-white mb-1">Jumlah Guru & Staf</label>
-                                <input type="number" id="prof-teachers" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                                <input type="number" id="prof-teachers" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             </div>
                             <div>
                                 <label class="block font-bold text-white mb-1">Jumlah Rombongan Belajar</label>
-                                <input type="number" id="prof-classes" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                                <input type="number" id="prof-classes" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                             <div>
                                 <label class="block font-bold text-white mb-1">Nomor Telepon / WhatsApp</label>
-                                <input type="text" id="prof-phone" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                                <input type="text" id="prof-phone" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             </div>
                             <div>
                                 <label class="block font-bold text-white mb-1">Email Resmi Sekolah</label>
-                                <input type="email" id="prof-email" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                                <input type="email" id="prof-email" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             </div>
                         </div>
 
                         <div class="text-xs">
                             <label class="block font-bold text-white mb-1">Alamat Lengkap Sekolah</label>
-                            <input type="text" id="prof-address" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                            <input type="text" id="prof-address" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                         </div>
 
                         <div class="text-xs">
                             <label class="block font-bold text-white mb-1">URL Embed Google Maps (Iframe Source)</label>
-                            <input type="text" id="prof-map-url" class="w-full px-3.5 py-2.5 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white font-mono text-[11px]">
+                            <input type="text" id="prof-map-url" class="w-full px-3.5 py-2.5 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white font-mono text-[11px]">
                         </div>
                     </form>
                 </div>
@@ -390,7 +401,7 @@
 
             <!-- ================= TAB 3: TEACHERS ================= -->
             <div id="tab-teachers" class="tab-content hidden space-y-6">
-                <div class="bg-secondary p-6 rounded-2xl border border-[#9e6f54] shadow-md text-white space-y-4">
+                <div class="bg-secondary p-6 rounded-[2px] border border-[#9e6f54] shadow-md text-white space-y-4">
                     <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#9e6f54] pb-4">
                         <div>
                             <h3 class="text-base font-bold text-white flex items-center gap-2">
@@ -398,7 +409,7 @@
                             </h3>
                             <p class="text-xs text-primary-100">Kelola daftar guru, NIP, jabatan, dan urutan foto profil.</p>
                         </div>
-                        <button type="button" onclick="openTeacherModal()" class="px-4 py-2.5 rounded-xl bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs shadow flex items-center gap-2 cursor-pointer">
+                        <button type="button" onclick="openTeacherModal()" class="px-4 py-2.5 rounded-[2px] bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs shadow flex items-center gap-2 cursor-pointer">
                             <i class="fa-solid fa-plus text-secondary"></i> Tambah Guru Baru
                         </button>
                     </div>
@@ -425,7 +436,7 @@
 
             <!-- ================= TAB 4: FACILITIES ================= -->
             <div id="tab-facilities" class="tab-content hidden space-y-6">
-                <div class="bg-secondary p-6 rounded-2xl border border-[#9e6f54] shadow-md text-white space-y-4">
+                <div class="bg-secondary p-6 rounded-[2px] border border-[#9e6f54] shadow-md text-white space-y-4">
                     <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#9e6f54] pb-4">
                         <div>
                             <h3 class="text-base font-bold text-white flex items-center gap-2">
@@ -433,7 +444,7 @@
                             </h3>
                             <p class="text-xs text-primary-100">Kelola foto dan penjelasan fasilitas pendukung kegiatan belajar.</p>
                         </div>
-                        <button type="button" onclick="openFacilityModal()" class="px-4 py-2.5 rounded-xl bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs shadow flex items-center gap-2 cursor-pointer">
+                        <button type="button" onclick="openFacilityModal()" class="px-4 py-2.5 rounded-[2px] bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs shadow flex items-center gap-2 cursor-pointer">
                             <i class="fa-solid fa-plus text-secondary"></i> Tambah Fasilitas Baru
                         </button>
                     </div>
@@ -446,7 +457,7 @@
 
             <!-- ================= TAB 5: POSTS ================= -->
             <div id="tab-posts" class="tab-content hidden space-y-6">
-                <div class="bg-secondary p-6 rounded-2xl border border-[#9e6f54] shadow-md text-white space-y-4">
+                <div class="bg-secondary p-6 rounded-[2px] border border-[#9e6f54] shadow-md text-white space-y-4">
                     <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#9e6f54] pb-4">
                         <div>
                             <h3 class="text-base font-bold text-white flex items-center gap-2">
@@ -454,7 +465,7 @@
                             </h3>
                             <p class="text-xs text-primary-100">Publikasikan artikel, pengumuman sekolah, atau informasi pendaftaran.</p>
                         </div>
-                        <button type="button" onclick="openPostModal()" class="px-4 py-2.5 rounded-xl bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs shadow flex items-center gap-2 cursor-pointer">
+                        <button type="button" onclick="openPostModal()" class="px-4 py-2.5 rounded-[2px] bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs shadow flex items-center gap-2 cursor-pointer">
                             <i class="fa-solid fa-plus text-secondary"></i> Buat Berita Baru
                         </button>
                     </div>
@@ -480,7 +491,7 @@
 
             <!-- ================= TAB 6: GALLERY ================= -->
             <div id="tab-gallery" class="tab-content hidden space-y-6">
-                <div class="bg-secondary p-6 rounded-2xl border border-[#9e6f54] shadow-md text-white space-y-4">
+                <div class="bg-secondary p-6 rounded-[2px] border border-[#9e6f54] shadow-md text-white space-y-4">
                     <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#9e6f54] pb-4">
                         <div>
                             <h3 class="text-base font-bold text-white flex items-center gap-2">
@@ -488,7 +499,7 @@
                             </h3>
                             <p class="text-xs text-primary-100">Unggah dokumentasi foto kegiatan, upacara, dan prestasi siswa.</p>
                         </div>
-                        <button type="button" onclick="openGalleryModal()" class="px-4 py-2.5 rounded-xl bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs shadow flex items-center gap-2 cursor-pointer">
+                        <button type="button" onclick="openGalleryModal()" class="px-4 py-2.5 rounded-[2px] bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs shadow flex items-center gap-2 cursor-pointer">
                             <i class="fa-solid fa-plus text-secondary"></i> Tambah Foto Galeri
                         </button>
                     </div>
@@ -506,7 +517,7 @@
 
     <!-- Teacher Modal -->
     <div id="modal-teacher" class="fixed inset-0 bg-black/70 z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-secondary text-white rounded-3xl border border-[#9e6f54] max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+        <div class="bg-secondary text-white rounded-[2px] border border-[#9e6f54] max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between border-b border-[#9e6f54] pb-3">
                 <h3 class="text-base font-bold text-white" id="teacher-modal-title">Tambah Guru / Staf Baru</h3>
                 <button type="button" onclick="closeModals()" class="text-primary hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
@@ -515,30 +526,30 @@
                 <input type="hidden" id="teacher-id">
                 <div>
                     <label class="block font-bold text-white mb-1">Nama Lengkap & Gelar</label>
-                    <input type="text" id="teacher-name" required placeholder="Contoh: ADE SUMARNA, S.Pd." class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <input type="text" id="teacher-name" required placeholder="Contoh: ADE SUMARNA, S.Pd." class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
                         <label class="block font-bold text-white mb-1">NIP (Opsional)</label>
-                        <input type="text" id="teacher-nip" placeholder="19800101..." class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                        <input type="text" id="teacher-nip" placeholder="19800101..." class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                     </div>
                     <div>
                         <label class="block font-bold text-white mb-1">Jabatan / Posisi</label>
-                        <input type="text" id="teacher-pos" required placeholder="Contoh: Guru Kelas" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                        <input type="text" id="teacher-pos" required placeholder="Contoh: Guru Kelas" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                     </div>
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Nomor Urutan Tampilan</label>
-                    <input type="number" id="teacher-order" value="1" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <input type="number" id="teacher-order" value="1" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Foto Guru (Upload File atau URL)</label>
-                    <input type="file" id="teacher-photo-file" accept="image/*" class="w-full text-xs text-primary file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-primary file:text-slate-950 mb-1.5">
-                    <input type="text" id="teacher-photo-url" placeholder="atau paste link URL foto online" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <input type="file" id="teacher-photo-file" accept="image/*" class="w-full text-xs text-primary file:mr-2 file:py-1 file:px-2.5 file:rounded-[2px] file:border-0 file:text-xs file:font-bold file:bg-primary file:text-slate-950 mb-1.5">
+                    <input type="text" id="teacher-photo-url" placeholder="atau paste link URL foto online" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                 </div>
                 <div class="pt-2 flex justify-end gap-2">
-                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-xl bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
-                    <button type="submit" id="btn-save-teacher" class="px-4 py-2 rounded-xl bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan Guru</button>
+                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-[2px] bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
+                    <button type="submit" id="btn-save-teacher" class="px-4 py-2 rounded-[2px] bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan Guru</button>
                 </div>
             </form>
         </div>
@@ -546,7 +557,7 @@
 
     <!-- Facility Modal -->
     <div id="modal-facility" class="fixed inset-0 bg-black/70 z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-secondary text-white rounded-3xl border border-[#9e6f54] max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+        <div class="bg-secondary text-white rounded-[2px] border border-[#9e6f54] max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between border-b border-[#9e6f54] pb-3">
                 <h3 class="text-base font-bold text-white" id="facility-modal-title">Tambah Fasilitas Baru</h3>
                 <button type="button" onclick="closeModals()" class="text-primary hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
@@ -555,20 +566,20 @@
                 <input type="hidden" id="facility-id">
                 <div>
                     <label class="block font-bold text-white mb-1">Nama Fasilitas</label>
-                    <input type="text" id="facility-name" required placeholder="Contoh: Laboratorium Komputer" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <input type="text" id="facility-name" required placeholder="Contoh: Laboratorium Komputer" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Deskripsi Singkat</label>
-                    <textarea id="facility-desc" rows="3" required placeholder="Fasilitas penunjang belajar siswa..." class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
+                    <textarea id="facility-desc" rows="3" required placeholder="Fasilitas penunjang belajar siswa..." class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Gambar Fasilitas (Upload File atau URL)</label>
-                    <input type="file" id="facility-image-file" accept="image/*" class="w-full text-xs text-primary file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-primary file:text-slate-950 mb-1.5">
-                    <input type="text" id="facility-image-url" placeholder="atau paste link URL gambar online" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <input type="file" id="facility-image-file" accept="image/*" class="w-full text-xs text-primary file:mr-2 file:py-1 file:px-2.5 file:rounded-[2px] file:border-0 file:text-xs file:font-bold file:bg-primary file:text-slate-950 mb-1.5">
+                    <input type="text" id="facility-image-url" placeholder="atau paste link URL gambar online" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                 </div>
                 <div class="pt-2 flex justify-end gap-2">
-                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-xl bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
-                    <button type="submit" id="btn-save-facility" class="px-4 py-2 rounded-xl bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan Fasilitas</button>
+                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-[2px] bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
+                    <button type="submit" id="btn-save-facility" class="px-4 py-2 rounded-[2px] bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan Fasilitas</button>
                 </div>
             </form>
         </div>
@@ -576,7 +587,7 @@
 
     <!-- Post Modal -->
     <div id="modal-post" class="fixed inset-0 bg-black/70 z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-secondary text-white rounded-3xl border border-[#9e6f54] max-w-2xl w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+        <div class="bg-secondary text-white rounded-[2px] border border-[#9e6f54] max-w-2xl w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between border-b border-[#9e6f54] pb-3">
                 <h3 class="text-base font-bold text-white" id="post-modal-title">Buat Berita / Pengumuman / PPDB</h3>
                 <button type="button" onclick="closeModals()" class="text-primary hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
@@ -586,11 +597,11 @@
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <div class="sm:col-span-2">
                         <label class="block font-bold text-white mb-1">Judul Berita</label>
-                        <input type="text" id="post-title" required placeholder="Judul artikel atau pengumuman..." class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                        <input type="text" id="post-title" required placeholder="Judul artikel atau pengumuman..." class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                     </div>
                     <div>
                         <label class="block font-bold text-white mb-1">Kategori</label>
-                        <select id="post-category" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                        <select id="post-category" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                             <option value="Berita">Berita</option>
                             <option value="Pengumuman">Pengumuman</option>
                             <option value="PPDB">PPDB</option>
@@ -600,24 +611,24 @@
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Ringkasan Singkat (Excerpt)</label>
-                    <textarea id="post-excerpt" rows="2" placeholder="Ringkasan 1-2 kalimat untuk kartu depan..." class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
+                    <textarea id="post-excerpt" rows="2" placeholder="Ringkasan 1-2 kalimat untuk kartu depan..." class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white"></textarea>
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Konten Lengkap Berita (Mendukung HTML)</label>
-                    <textarea id="post-content" rows="6" required placeholder="Tulis isi berita lengkap di sini..." class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white font-mono"></textarea>
+                    <textarea id="post-content" rows="6" required placeholder="Tulis isi berita lengkap di sini..." class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white font-mono"></textarea>
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Foto Sampul / Banner (Upload File atau URL)</label>
-                    <input type="file" id="post-image-file" accept="image/*" class="w-full text-xs text-primary file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-primary file:text-slate-950 mb-1.5">
-                    <input type="text" id="post-image-url" placeholder="atau paste link URL gambar online" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <input type="file" id="post-image-file" accept="image/*" class="w-full text-xs text-primary file:mr-2 file:py-1 file:px-2.5 file:rounded-[2px] file:border-0 file:text-xs file:font-bold file:bg-primary file:text-slate-950 mb-1.5">
+                    <input type="text" id="post-image-url" placeholder="atau paste link URL gambar online" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                 </div>
                 <div class="flex items-center gap-2 pt-1">
-                    <input type="checkbox" id="post-published" checked class="w-4 h-4 rounded text-primary focus:ring-primary">
+                    <input type="checkbox" id="post-published" checked class="w-4 h-4 rounded-[2px] text-primary focus:ring-primary">
                     <label for="post-published" class="font-bold text-white">Terbitkan sekarang ke publik</label>
                 </div>
                 <div class="pt-2 flex justify-end gap-2">
-                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-xl bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
-                    <button type="submit" id="btn-save-post" class="px-4 py-2 rounded-xl bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan Berita</button>
+                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-[2px] bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
+                    <button type="submit" id="btn-save-post" class="px-4 py-2 rounded-[2px] bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan Berita</button>
                 </div>
             </form>
         </div>
@@ -625,7 +636,7 @@
 
     <!-- Gallery Modal -->
     <div id="modal-gallery" class="fixed inset-0 bg-black/70 z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-secondary text-white rounded-3xl border border-[#9e6f54] max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+        <div class="bg-secondary text-white rounded-[2px] border border-[#9e6f54] max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between border-b border-[#9e6f54] pb-3">
                 <h3 class="text-base font-bold text-white">Tambah Foto Galeri Baru</h3>
                 <button type="button" onclick="closeModals()" class="text-primary hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
@@ -633,11 +644,11 @@
             <form id="form-gallery" class="space-y-3.5 text-xs">
                 <div>
                     <label class="block font-bold text-white mb-1">Judul / Keterangan Foto</label>
-                    <input type="text" id="gallery-title" required placeholder="Contoh: Upacara Bendera Hari Senin" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <input type="text" id="gallery-title" required placeholder="Contoh: Upacara Bendera Hari Senin" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Kategori Kegiatan</label>
-                    <select id="gallery-category" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <select id="gallery-category" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                         <option value="Kegiatan">Kegiatan Siswa</option>
                         <option value="Prestasi">Prestasi & Lomba</option>
                         <option value="Fasilitas">Sarana / Fasilitas</option>
@@ -646,12 +657,12 @@
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">File Foto (Upload File atau URL)</label>
-                    <input type="file" id="gallery-image-file" accept="image/*" class="w-full text-xs text-primary file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-primary file:text-slate-950 mb-1.5">
-                    <input type="text" id="gallery-image-url" placeholder="atau paste link URL gambar online" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white">
+                    <input type="file" id="gallery-image-file" accept="image/*" class="w-full text-xs text-primary file:mr-2 file:py-1 file:px-2.5 file:rounded-[2px] file:border-0 file:text-xs file:font-bold file:bg-primary file:text-slate-950 mb-1.5">
+                    <input type="text" id="gallery-image-url" placeholder="atau paste link URL gambar online" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white">
                 </div>
                 <div class="pt-2 flex justify-end gap-2">
-                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-xl bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
-                    <button type="submit" id="btn-save-gallery" class="px-4 py-2 rounded-xl bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan Foto</button>
+                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-[2px] bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
+                    <button type="submit" id="btn-save-gallery" class="px-4 py-2 rounded-[2px] bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan Foto</button>
                 </div>
             </form>
         </div>
@@ -659,7 +670,7 @@
 
     <!-- Supabase Settings Modal -->
     <div id="modal-supabase-settings" class="fixed inset-0 bg-black/70 z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-secondary text-white rounded-3xl border border-[#9e6f54] max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+        <div class="bg-secondary text-white rounded-[2px] border border-[#9e6f54] max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between border-b border-[#9e6f54] pb-3">
                 <h3 class="text-base font-bold text-white flex items-center gap-2">
                     <i class="fa-solid fa-gear text-primary"></i> Pengaturan Koneksi Supabase
@@ -669,16 +680,16 @@
             <form id="form-supabase-settings" class="space-y-3.5 text-xs">
                 <div>
                     <label class="block font-bold text-white mb-1">Supabase Project URL</label>
-                    <input type="url" id="setting-supabase-url" required placeholder="https://your-project-ref.supabase.co" class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white font-mono text-xs">
+                    <input type="url" id="setting-supabase-url" required placeholder="https://your-project-ref.supabase.co" class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white font-mono text-xs">
                     <p class="text-[10px] text-primary-200 mt-1">Dapatkan di Supabase Dashboard &rarr; Project Settings &rarr; API &rarr; Project URL</p>
                 </div>
                 <div>
                     <label class="block font-bold text-white mb-1">Supabase API Key (Anon / Public)</label>
-                    <input type="text" id="setting-supabase-key" required class="w-full px-3 py-2 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white font-mono text-xs">
+                    <input type="text" id="setting-supabase-key" required class="w-full px-3 py-2 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white font-mono text-xs">
                 </div>
                 <div class="pt-2 flex justify-end gap-2">
-                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-xl bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
-                    <button type="submit" class="px-4 py-2 rounded-xl bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan & Reload</button>
+                    <button type="button" onclick="closeModals()" class="px-4 py-2 rounded-[2px] bg-[#3b2116] text-primary hover:text-white font-bold">Batal</button>
+                    <button type="submit" class="px-4 py-2 rounded-[2px] bg-primary text-slate-950 font-extrabold shadow hover:bg-primary-200">Simpan & Reload</button>
                 </div>
             </form>
         </div>
@@ -790,9 +801,9 @@
 
             document.querySelectorAll('.nav-tab').forEach(el => {
                 if (el.getAttribute('data-tab') === tabId) {
-                    el.className = 'nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition text-slate-950 font-extrabold bg-primary shadow-sm';
+                    el.className = 'nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[2px] transition text-slate-950 font-extrabold bg-primary shadow-sm';
                 } else {
-                    el.className = 'nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition text-primary hover:text-white hover:bg-[#6d4330]';
+                    el.className = 'nav-tab w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[2px] transition text-primary hover:text-white hover:bg-[#6d4330]';
                 }
             });
 
@@ -822,7 +833,7 @@
             const bgClass = type === 'success' ? 'bg-emerald-600 border-emerald-500' : 'bg-rose-600 border-rose-500';
             const icon = type === 'success' ? 'fa-circle-check' : 'fa-triangle-exclamation';
 
-            toast.className = `${bgClass} text-white px-4 py-3 rounded-2xl shadow-2xl border text-xs font-bold flex items-center gap-2.5 pointer-events-auto transform translate-y-2 opacity-0 transition duration-300`;
+            toast.className = `${bgClass} text-white px-4 py-3 rounded-[2px] shadow-2xl border text-xs font-bold flex items-center gap-2.5 pointer-events-auto transform translate-y-2 opacity-0 transition duration-300`;
             toast.innerHTML = `<i class="fa-solid ${icon} text-base shrink-0"></i> <span class="break-words">${message}</span>`;
             
             container.appendChild(toast);
@@ -853,10 +864,10 @@
             const btn = document.getElementById('save-changes-btn');
             if (!btn) return;
             if (status) {
-                btn.className = "px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs transition flex items-center gap-2 shadow-xl animate-pulse cursor-pointer border-2 border-amber-300";
+                btn.className = "px-4 py-2 rounded-[2px] bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs transition flex items-center gap-2 shadow-xl animate-pulse cursor-pointer border-2 border-amber-300";
                 btn.innerHTML = `<i class="fa-solid fa-floppy-disk text-slate-950"></i> <span class="hidden sm:inline">Simpan Perubahan (Ada Perubahan!)</span><span class="sm:hidden">Simpan!</span>`;
             } else {
-                btn.className = "px-3.5 py-2 rounded-xl bg-primary hover:bg-primary-200 text-slate-950 text-xs font-extrabold transition flex items-center gap-2 shadow-md cursor-pointer";
+                btn.className = "px-3.5 py-2 rounded-[2px] bg-primary hover:bg-primary-200 text-slate-950 text-xs font-extrabold transition flex items-center gap-2 shadow-md cursor-pointer";
                 btn.innerHTML = `<i class="fa-solid fa-floppy-disk text-secondary"></i> <span class="hidden sm:inline">Simpan Perubahan</span><span class="sm:hidden">Simpan</span>`;
             }
         };
@@ -1081,15 +1092,15 @@
             tbody.innerHTML = teachers.map(t => `
                 <tr class="hover:bg-[#835841]/50 transition">
                     <td class="px-4 py-3">
-                        <img src="${t.photo || './uploads/teachers/placeholder.jpg'}" alt="${t.name}" class="w-10 h-10 rounded-xl object-cover border border-[#835841]">
+                        <img src="${t.photo || './uploads/teachers/placeholder.jpg'}" alt="${t.name}" class="w-10 h-10 rounded-[2px] object-cover border border-[#835841]">
                     </td>
                     <td class="px-4 py-3 font-bold text-white">${t.name}</td>
                     <td class="px-4 py-3 font-mono text-primary-200">${t.nip || '-'}</td>
-                    <td class="px-4 py-3"><span class="px-2.5 py-1 rounded-lg bg-[#3b2116] text-primary font-semibold text-[11px] border border-[#6d4330]">${t.position}</span></td>
+                    <td class="px-4 py-3"><span class="px-2.5 py-1 rounded-[2px] bg-[#3b2116] text-primary font-semibold text-[11px] border border-[#6d4330]">${t.position}</span></td>
                     <td class="px-4 py-3 text-center font-bold text-primary">${t.order || 1}</td>
                     <td class="px-4 py-3 text-right space-x-1">
-                        <button type="button" onclick="editTeacher('${t.id}')" class="px-2.5 py-1.5 rounded-lg bg-primary text-slate-950 font-bold hover:bg-primary-200"><i class="fa-solid fa-pen"></i></button>
-                        <button type="button" onclick="deleteTeacher('${t.id}', '${t.name.replace(/'/g, "\\'")}')" class="px-2.5 py-1.5 rounded-lg bg-rose-600/30 text-rose-200 hover:bg-rose-600 hover:text-white font-bold"><i class="fa-solid fa-trash"></i></button>
+                        <button type="button" onclick="editTeacher('${t.id}')" class="px-2.5 py-1.5 rounded-[2px] bg-primary text-slate-950 font-bold hover:bg-primary-200"><i class="fa-solid fa-pen"></i></button>
+                        <button type="button" onclick="deleteTeacher('${t.id}', '${t.name.replace(/'/g, "\\'")}')" class="px-2.5 py-1.5 rounded-[2px] bg-rose-600/30 text-rose-200 hover:bg-rose-600 hover:text-white font-bold"><i class="fa-solid fa-trash"></i></button>
                     </td>
                 </tr>
             `).join('');
@@ -1197,15 +1208,15 @@
                 return;
             }
             grid.innerHTML = facilities.map(f => `
-                <div class="bg-[#9e6f54] p-4 rounded-2xl border border-[#835841] flex flex-col justify-between space-y-3 shadow-md">
+                <div class="bg-[#9e6f54] p-4 rounded-[2px] border border-[#835841] flex flex-col justify-between space-y-3 shadow-md">
                     <div>
-                        <img src="${f.image || 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400'}" alt="${f.name}" class="w-full h-36 object-cover rounded-xl border border-[#835841] mb-2.5">
+                        <img src="${f.image || 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400'}" alt="${f.name}" class="w-full h-36 object-cover rounded-[2px] border border-[#835841] mb-2.5">
                         <h4 class="font-bold text-white text-sm">${f.name}</h4>
                         <p class="text-xs text-primary-100 mt-1 line-clamp-2">${f.description}</p>
                     </div>
                     <div class="pt-2 border-t border-[#835841] flex justify-end gap-1.5">
-                        <button type="button" onclick="editFacility('${f.id}')" class="px-2.5 py-1.5 rounded-lg bg-primary text-slate-950 font-bold hover:bg-primary-200"><i class="fa-solid fa-pen"></i></button>
-                        <button type="button" onclick="deleteFacility('${f.id}', '${f.name.replace(/'/g, "\\'")}')" class="px-2.5 py-1.5 rounded-lg bg-rose-600/30 text-rose-200 hover:bg-rose-600 hover:text-white font-bold"><i class="fa-solid fa-trash"></i></button>
+                        <button type="button" onclick="editFacility('${f.id}')" class="px-2.5 py-1.5 rounded-[2px] bg-primary text-slate-950 font-bold hover:bg-primary-200"><i class="fa-solid fa-pen"></i></button>
+                        <button type="button" onclick="deleteFacility('${f.id}', '${f.name.replace(/'/g, "\\'")}')" class="px-2.5 py-1.5 rounded-[2px] bg-rose-600/30 text-rose-200 hover:bg-rose-600 hover:text-white font-bold"><i class="fa-solid fa-trash"></i></button>
                     </div>
                 </div>
             `).join('');
@@ -1309,12 +1320,12 @@
                 return;
             }
             container.innerHTML = posts.slice(0, 3).map(p => `
-                <div class="p-3 bg-[#9e6f54] rounded-xl border border-[#835841] flex items-center justify-between gap-3">
+                <div class="p-3 bg-[#9e6f54] rounded-[2px] border border-[#835841] flex items-center justify-between gap-3">
                     <div class="min-w-0">
                         <div class="font-bold text-white text-xs truncate">${p.title}</div>
                         <div class="text-[10px] text-primary-200 mt-0.5">${p.published_at ? new Date(p.published_at).toLocaleDateString('id-ID') : '-'} &bull; <span class="text-primary font-semibold">${p.category}</span></div>
                     </div>
-                    <span class="px-2 py-0.5 rounded text-[9px] font-extrabold shrink-0 ${p.is_published ? 'bg-emerald-600 text-white' : 'bg-slate-700 text-slate-300'}">
+                    <span class="px-2 py-0.5 rounded-[2px] text-[9px] font-extrabold shrink-0 ${p.is_published ? 'bg-emerald-600 text-white' : 'bg-slate-700 text-slate-300'}">
                         ${p.is_published ? 'Terbit' : 'Draft'}
                     </span>
                 </div>
@@ -1333,10 +1344,10 @@
                         <a href="./berita.html?slug=${p.slug}" target="_blank" class="hover:text-primary">${p.title}</a>
                     </td>
                     <td class="px-4 py-3">
-                        <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#3b2116] text-primary border border-[#6d4330]">${p.category || 'Berita'}</span>
+                        <span class="px-2 py-0.5 rounded-[2px] text-[10px] font-bold bg-[#3b2116] text-primary border border-[#6d4330]">${p.category || 'Berita'}</span>
                     </td>
                     <td class="px-4 py-3">
-                        <span class="px-2 py-0.5 rounded text-[10px] font-bold ${p.is_published ? 'bg-emerald-600/40 text-emerald-200 border border-emerald-500' : 'bg-slate-700 text-slate-300'}">
+                        <span class="px-2 py-0.5 rounded-[2px] text-[10px] font-bold ${p.is_published ? 'bg-emerald-600/40 text-emerald-200 border border-emerald-500' : 'bg-slate-700 text-slate-300'}">
                             ${p.is_published ? 'Terbit' : 'Draft'}
                         </span>
                     </td>
@@ -1344,8 +1355,8 @@
                         ${p.published_at ? new Date(p.published_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '-'}
                     </td>
                     <td class="px-4 py-3 text-right space-x-1">
-                        <button type="button" onclick="editPost('${p.id}')" class="px-2.5 py-1.5 rounded-lg bg-primary text-slate-950 font-bold hover:bg-primary-200"><i class="fa-solid fa-pen"></i></button>
-                        <button type="button" onclick="deletePost('${p.id}', '${p.title.replace(/'/g, "\\'")}')" class="px-2.5 py-1.5 rounded-lg bg-rose-600/30 text-rose-200 hover:bg-rose-600 hover:text-white font-bold"><i class="fa-solid fa-trash"></i></button>
+                        <button type="button" onclick="editPost('${p.id}')" class="px-2.5 py-1.5 rounded-[2px] bg-primary text-slate-950 font-bold hover:bg-primary-200"><i class="fa-solid fa-pen"></i></button>
+                        <button type="button" onclick="deletePost('${p.id}', '${p.title.replace(/'/g, "\\'")}')" class="px-2.5 py-1.5 rounded-[2px] bg-rose-600/30 text-rose-200 hover:bg-rose-600 hover:text-white font-bold"><i class="fa-solid fa-trash"></i></button>
                     </td>
                 </tr>
             `).join('');
@@ -1459,8 +1470,8 @@
                 return;
             }
             grid.innerHTML = galleries.map(g => `
-                <div class="bg-[#9e6f54] p-2.5 rounded-2xl border border-[#835841] flex flex-col justify-between space-y-2 shadow-md">
-                    <div class="aspect-square rounded-xl overflow-hidden bg-black/40">
+                <div class="bg-[#9e6f54] p-2.5 rounded-[2px] border border-[#835841] flex flex-col justify-between space-y-2 shadow-md">
+                    <div class="aspect-square rounded-[2px] overflow-hidden bg-black/40">
                         <img src="${g.image}" alt="${g.title}" class="w-full h-full object-cover hover:scale-105 transition transform duration-300">
                     </div>
                     <div>
@@ -1468,7 +1479,7 @@
                         <h4 class="font-bold text-white text-xs truncate">${g.title}</h4>
                     </div>
                     <div class="pt-1.5 border-t border-[#835841] flex justify-end">
-                        <button type="button" onclick="deleteGallery('${g.id}', '${g.title.replace(/'/g, "\\'")}')" class="px-2.5 py-1 rounded-lg bg-rose-600/30 text-rose-200 hover:bg-rose-600 hover:text-white text-xs font-bold transition"><i class="fa-solid fa-trash mr-1"></i> Hapus</button>
+                        <button type="button" onclick="deleteGallery('${g.id}', '${g.title.replace(/'/g, "\\'")}')" class="px-2.5 py-1 rounded-[2px] bg-rose-600/30 text-rose-200 hover:bg-rose-600 hover:text-white text-xs font-bold transition"><i class="fa-solid fa-trash mr-1"></i> Hapus</button>
                     </div>
                 </div>
             `).join('');

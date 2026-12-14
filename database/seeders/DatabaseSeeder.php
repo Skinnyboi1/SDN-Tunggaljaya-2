@@ -158,40 +158,22 @@ class DatabaseSeeder extends Seeder
         Facility::truncate();
         $facilitiesData = [
             [
-                'name' => 'Laboratorium Komputer & TIK',
-                'description' => 'Dilengkapi 30 unit PC modern dengan koneksi internet cepat untuk menunjang literasi digital peserta didik.',
-                'image' => 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=600&auto=format&fit=crop',
-                'icon' => 'laptop'
-            ],
-            [
-                'name' => 'Perpustakaan Literasi Cerdas',
-                'description' => 'Koleksi ribuan buku pelajaran, sains, dongeng, dan sudut baca digital yang nyaman dan ber-AC.',
-                'image' => 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=600&auto=format&fit=crop',
-                'icon' => 'book'
-            ],
-            [
-                'name' => 'Ruang Kelas Multimedia',
-                'description' => 'Ruang belajar interaktif dilengkapi dengan Smart Projector, proyektor pro, dan ventilasi udara yang sejuk.',
+                'name' => 'Ruang Kelas',
+                'description' => 'Ruang belajar yang bersih, nyaman, dan kondusif dengan pencahayaan serta ventilasi udara yang baik untuk kegiatan belajar mengajar siswa.',
                 'image' => 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=600&auto=format&fit=crop',
                 'icon' => 'desktop'
             ],
             [
-                'name' => 'Lapangan Olahraga Serbaguna',
-                'description' => 'Fasilitas outdoor untuk bulutangkis, bola basket, futsal, dan upacara bendera mingguan.',
+                'name' => 'Lapangan Serbaguna',
+                'description' => 'Fasilitas outdoor untuk kegiatan upacara bendera, olahraga, senam bersama, dan berbagai aktivitas siswa.',
                 'image' => 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=600&auto=format&fit=crop',
                 'icon' => 'football'
             ],
             [
-                'name' => 'Kantin Sehat & Higenis',
-                'description' => 'Kantin sekolah terverifikasi Dinas Kesehatan menyediakan makanan nutrisi seimbang untuk para siswa.',
-                'image' => 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=600&auto=format&fit=crop',
-                'icon' => 'utensils'
-            ],
-            [
-                'name' => 'Ruang UKS & Konseling',
-                'description' => 'Fasilitas kesehatan pertolongan pertama dengan dokter kecil pembina terdedikasi.',
-                'image' => 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=600&auto=format&fit=crop',
-                'icon' => 'first-aid'
+                'name' => 'Perpustakaan',
+                'description' => 'Koleksi buku pelajaran, sains, cerita anak, dan ruang baca yang nyaman untuk menumbuhkan minat baca siswa.',
+                'image' => 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=600&auto=format&fit=crop',
+                'icon' => 'book'
             ],
         ];
         foreach ($facilitiesData as $fac) {
@@ -207,7 +189,7 @@ class DatabaseSeeder extends Seeder
                 'category' => 'Pengumuman',
                 'excerpt' => 'SDN Tunggaljaya 2 membuka pendaftaran calon siswa baru. Simak syarat, jadwal gelombang, dan mekanisme pendaftaran lengkapnya di sini.',
                 'content' => '<p>SDN Tunggaljaya 2 resmi membuka <strong>Penerimaan Peserta Didik Baru (PPDB) Tahun Ajaran 2026/2027</strong>. Pendaftaran dapat dilakukan secara online melalui website ini atau langsung datang ke sekretariat PPDB sekolah.</p><h3>Persyaratan Pendaftaran:</h3><ul><li>Akte Kelahiran (Fotokopi)</li><li>Kartu Keluarga / KK (Fotokopi)</li><li>Pasfoto Ukuran 3x4 (3 Lembar)</li><li>Usia Minimal 6 Tahun per 1 Juli 2026</li></ul><p>Mari bergabung menjadi bagian dari keluarga besar SDN Tunggaljaya 2!</p>',
-                'image' => 'https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop',
+                'image' => '/images/IMG_2308.jpg',
                 'is_published' => true,
                 'published_at' => now()->subDays(2),
                 'author_id' => $operator->id,
@@ -223,17 +205,6 @@ class DatabaseSeeder extends Seeder
                 'published_at' => now()->subDays(5),
                 'author_id' => $operator->id,
             ],
-            [
-                'title' => 'Peluncuran Program Literasi Digital & Extrakulikuler Coding untuk Kelas IV-VI',
-                'slug' => Str::slug('Peluncuran Program Literasi Digital Extrakulikuler Coding'),
-                'category' => 'Berita',
-                'excerpt' => 'Mengawali semester baru, SDN Tunggaljaya 2 meluncurkan ekstrakurikuler baru di bidang Coding & Logika Komputer.',
-                'content' => '<p>Dalam upaya membekali siswa dengan keahlian abad ke-21, SDN Tunggaljaya 2 secara resmi memulai program <i>Elementary Coding Club</i>.</p><p>Siswa akan diajarkan dasar logika pemrograman, animasi 2D, dan pengenalan kecerdasan buatan secara interaktif dan menyenangkan.</p>',
-                'image' => 'https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop',
-                'is_published' => true,
-                'published_at' => now()->subDays(10),
-                'author_id' => $operator->id,
-            ],
         ];
         foreach ($postsData as $p) {
             Post::create($p);
@@ -244,33 +215,18 @@ class DatabaseSeeder extends Seeder
         $galleryData = [
             [
                 'title' => 'Kegiatan Upacara Bendera Hari Senin',
-                'image' => 'https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?q=80&w=600&auto=format&fit=crop',
+                'image' => '/images/upacara_bendera.jpg',
                 'category' => 'Upacara'
             ],
             [
-                'title' => 'Praktek Sains di Laboratorium Komputer',
-                'image' => 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=600&auto=format&fit=crop',
-                'category' => 'Akademik'
+                'title' => 'Lomba Baris - Berbaris Tingkat Kelurahan',
+                'image' => '/images/IMG_1162.jpg',
+                'category' => 'Kegiatan'
             ],
             [
-                'title' => 'Latihan Rutin Pramuka Penggalang',
-                'image' => 'https://images.unsplash.com/photo-1526976668912-1a811878dd37?q=80&w=600&auto=format&fit=crop',
-                'category' => 'Ekstrakurikuler'
-            ],
-            [
-                'title' => 'Pentas Seni & Kreasi Siswa Akhir Tahun',
-                'image' => 'https://images.unsplash.com/photo-1460518451285-97b6aa326961?q=80&w=600&auto=format&fit=crop',
-                'category' => 'Seni & Budaya'
-            ],
-            [
-                'title' => 'Lomba Olahraga Sepakbola Antar Kelas',
-                'image' => 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=600&auto=format&fit=crop',
-                'category' => 'Olahraga'
-            ],
-            [
-                'title' => 'Kerja Bakti Lingkungan Sekolah Hijau',
-                'image' => 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=600&auto=format&fit=crop',
-                'category' => 'Lingkungan'
+                'title' => 'Kegiatan Apel & Kebersamaan Siswa di Halaman Sekolah',
+                'image' => '/images/IMG_2308.jpg',
+                'category' => 'Kegiatan'
             ],
         ];
         foreach ($galleryData as $gal) {

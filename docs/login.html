@@ -54,6 +54,17 @@
                     },
                     fontFamily: {
                         sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '2px',
+                        DEFAULT: '2px',
+                        md: '2px',
+                        lg: '2px',
+                        xl: '2px',
+                        '2xl': '2px',
+                        '3xl': '2px',
+                        full: '2px',
                     }
                 }
             }
@@ -65,7 +76,7 @@
     <div class="w-full max-w-md">
         <!-- Logo & Header Branding -->
         <div class="text-center mb-6 space-y-2">
-            <div class="inline-flex items-center justify-center p-3 rounded-2xl bg-secondary shadow-lg border border-secondary-600 mb-1">
+            <div class="inline-flex items-center justify-center p-3 rounded-[2px] bg-secondary shadow-lg border border-secondary-600 mb-1">
                 <img src="./images/logo.png" alt="Logo SDN Tunggaljaya 2" class="w-12 h-12 object-contain">
             </div>
             <h1 class="text-2xl font-extrabold text-[#3b2116] tracking-tight">SD N TUNGGALJAYA 2</h1>
@@ -73,7 +84,7 @@
         </div>
 
         <!-- Main Login Card -->
-        <div class="bg-secondary rounded-3xl p-6 sm:p-8 shadow-2xl border border-[#9e6f54] text-white space-y-6">
+        <div class="bg-secondary rounded-[2px] p-6 sm:p-8 shadow-2xl border border-[#9e6f54] text-white space-y-6">
             
             <div class="border-b border-[#9e6f54] pb-4 flex items-center justify-between">
                 <div>
@@ -82,13 +93,13 @@
                     </h2>
                     <p class="text-xs text-primary-100">Gunakan akun email admin Supabase Anda.</p>
                 </div>
-                <span class="px-2.5 py-1 rounded-full bg-[#3b2116] text-[10px] font-extrabold text-emerald-400 border border-[#6d4330]">
+                <span class="px-2.5 py-1 rounded-[2px] bg-[#3b2116] text-[10px] font-extrabold text-emerald-400 border border-[#6d4330]">
                     v2.0 Online
                 </span>
             </div>
 
             <!-- Flash Alert Message Box -->
-            <div id="login-alert" class="hidden p-3.5 rounded-2xl text-xs font-semibold flex items-start gap-2.5 shadow-md">
+            <div id="login-alert" class="hidden p-3.5 rounded-[2px] text-xs font-semibold flex items-start gap-2.5 shadow-md">
                 <i id="alert-icon" class="fa-solid fa-circle-info text-base shrink-0 mt-0.5"></i>
                 <div id="alert-message" class="leading-relaxed"></div>
             </div>
@@ -101,7 +112,7 @@
                         <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-primary-200">
                             <i class="fa-solid fa-envelope"></i>
                         </div>
-                        <input type="email" id="email" required placeholder="operator.tunggaljaya2@gmail.com" class="w-full pl-10 pr-3.5 py-3 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white placeholder-primary-300 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition">
+                        <input type="email" id="email" required placeholder="operator.tunggaljaya2@gmail.com" class="w-full pl-10 pr-3.5 py-3 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white placeholder-primary-300 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition">
                     </div>
                 </div>
 
@@ -113,7 +124,7 @@
                         <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-primary-200">
                             <i class="fa-solid fa-key"></i>
                         </div>
-                        <input type="password" id="password" required placeholder="••••••••" class="w-full pl-10 pr-10 py-3 rounded-xl bg-[#3b2116] border border-[#6d4330] text-white placeholder-primary-300 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition">
+                        <input type="password" id="password" required placeholder="••••••••" class="w-full pl-10 pr-10 py-3 rounded-[2px] bg-[#3b2116] border border-[#6d4330] text-white placeholder-primary-300 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition">
                         <button type="button" id="toggle-password" class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-primary-200 hover:text-white transition">
                             <i id="password-eye-icon" class="fa-solid fa-eye"></i>
                         </button>
@@ -121,7 +132,7 @@
                 </div>
 
                 <div class="pt-2">
-                    <button type="submit" id="submit-btn" class="w-full py-3.5 px-4 rounded-xl bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs transition shadow-lg flex items-center justify-center gap-2 cursor-pointer">
+                    <button type="submit" id="submit-btn" class="w-full py-3.5 px-4 rounded-[2px] bg-primary hover:bg-primary-200 text-slate-950 font-extrabold text-xs transition shadow-lg flex items-center justify-center gap-2 cursor-pointer">
                         <i class="fa-solid fa-right-to-bracket text-secondary"></i> <span id="btn-text">Masuk ke Panel Operator</span>
                     </button>
                 </div>

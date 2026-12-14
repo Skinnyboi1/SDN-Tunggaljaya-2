@@ -55,6 +55,17 @@
                     },
                     fontFamily: {
                         sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '2px',
+                        DEFAULT: '2px',
+                        md: '2px',
+                        lg: '2px',
+                        xl: '2px',
+                        '2xl': '2px',
+                        '3xl': '2px',
+                        full: '2px',
                     }
                 }
             }
@@ -114,7 +125,7 @@
             </div>
             
             <div class="flex items-center gap-2.5">
-                <span class="px-2 py-0.5 rounded text-[10px] sm:text-[11px] font-bold bg-[#835841] text-primary border border-[#6c4837]">
+                <span class="px-2 py-0.5 rounded-[2px] text-[10px] sm:text-[11px] font-bold bg-[#835841] text-primary border border-[#6c4837]">
                     <i class="fa-solid fa-user-tag mr-1 text-primary"></i> Role: 
                     @auth
                         <strong class="text-white">{{ strtoupper(auth()->user()->role) }}</strong>
@@ -125,7 +136,7 @@
 
                 @auth
                     @if(auth()->user()->isOperator())
-                        <a href="{{ route('operator.dashboard', [], false) }}" class="px-2.5 py-1 rounded-lg bg-primary hover:bg-primary-200 text-[#3b2116] font-extrabold transition flex items-center gap-1 text-[11px] sm:text-xs shadow-sm">
+                        <a href="{{ route('operator.dashboard', [], false) }}" class="px-2.5 py-1 rounded-[2px] bg-primary hover:bg-primary-200 text-[#3b2116] font-extrabold transition flex items-center gap-1 text-[11px] sm:text-xs shadow-sm">
                             <i class="fa-solid fa-gauge"></i> Panel Operator
                         </a>
                     @endif
@@ -151,7 +162,7 @@
                 
                 <!-- Logo & Brand Name -->
                 <a href="{{ route('home', [], false) }}" class="flex items-center gap-2.5 sm:gap-3 group">
-                    <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-primary flex items-center justify-center p-1 shadow-md border border-primary-200 group-hover:scale-105 transition transform shrink-0">
+                    <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-[2px] bg-primary flex items-center justify-center p-1 shadow-md border border-primary-200 group-hover:scale-105 transition transform shrink-0">
                         <img src="/images/logo.png" alt="Logo SD N TUNGGALJAYA 2" class="w-full h-full object-contain">
                     </div>
                     <div>
@@ -162,18 +173,18 @@
 
                 <!-- Desktop Navigation Links -->
                 <nav class="hidden md:flex items-center gap-1 font-semibold text-sm">
-                    <a href="{{ route('home', [], false) }}#beranda" class="px-3 py-2 rounded-lg text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Beranda</a>
-                    <a href="{{ route('home', [], false) }}#visimisi" class="px-3 py-2 rounded-lg text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Visi & Misi</a>
-                    <a href="{{ route('home', [], false) }}#guru" class="px-3 py-2 rounded-lg text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Guru & Staf</a>
-                    <a href="{{ route('home', [], false) }}#fasilitas" class="px-3 py-2 rounded-lg text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Fasilitas</a>
-                    <a href="{{ route('home', [], false) }}#berita" class="px-3 py-2 rounded-lg text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Berita</a>
-                    <a href="{{ route('home', [], false) }}#galeri" class="px-3 py-2 rounded-lg text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Galeri</a>
-                    <a href="{{ route('home', [], false) }}#kontak" class="px-3 py-2 rounded-lg text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Kontak</a>
+                    <a href="{{ route('home', [], false) }}#beranda" class="px-3 py-2 rounded-[2px] text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Beranda</a>
+                    <a href="{{ route('home', [], false) }}#visimisi" class="px-3 py-2 rounded-[2px] text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Visi & Misi</a>
+                    <a href="{{ route('home', [], false) }}#guru" class="px-3 py-2 rounded-[2px] text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Guru & Staf</a>
+                    <a href="{{ route('home', [], false) }}#fasilitas" class="px-3 py-2 rounded-[2px] text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Fasilitas</a>
+                    <a href="{{ route('home', [], false) }}#berita" class="px-3 py-2 rounded-[2px] text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Berita</a>
+                    <a href="{{ route('home', [], false) }}#galeri" class="px-3 py-2 rounded-[2px] text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Galeri</a>
+                    <a href="{{ route('home', [], false) }}#kontak" class="px-3 py-2 rounded-[2px] text-white/90 hover:text-white hover:bg-[#9e6f54] transition">Kontak</a>
                 </nav>
 
                 <!-- Mobile Menu Button -->
                 <div class="md:hidden">
-                    <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="p-2 rounded-xl bg-[#9e6f54] text-white hover:bg-[#835841] focus:outline-none border border-[#835841]">
+                    <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="p-2 rounded-[2px] bg-[#9e6f54] text-white hover:bg-[#835841] focus:outline-none border border-[#835841]">
                         <i class="fa-solid fa-bars text-lg"></i>
                     </button>
                 </div>
@@ -182,20 +193,20 @@
 
         <!-- Mobile Navigation Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-[#b68a70] border-b border-[#835841] px-4 pt-2 pb-4 space-y-1">
-            <a href="{{ route('home', [], false) }}#beranda" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Beranda</a>
-            <a href="{{ route('home', [], false) }}#visimisi" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Visi & Misi</a>
-            <a href="{{ route('home', [], false) }}#guru" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Guru & Staf</a>
-            <a href="{{ route('home', [], false) }}#fasilitas" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Fasilitas</a>
-            <a href="{{ route('home', [], false) }}#berita" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Berita</a>
-            <a href="{{ route('home', [], false) }}#galeri" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Galeri</a>
-            <a href="{{ route('home', [], false) }}#kontak" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Kontak</a>
+            <a href="{{ route('home', [], false) }}#beranda" class="mobile-nav-link block px-3 py-2.5 rounded-[2px] text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Beranda</a>
+            <a href="{{ route('home', [], false) }}#visimisi" class="mobile-nav-link block px-3 py-2.5 rounded-[2px] text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Visi & Misi</a>
+            <a href="{{ route('home', [], false) }}#guru" class="mobile-nav-link block px-3 py-2.5 rounded-[2px] text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Guru & Staf</a>
+            <a href="{{ route('home', [], false) }}#fasilitas" class="mobile-nav-link block px-3 py-2.5 rounded-[2px] text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Fasilitas</a>
+            <a href="{{ route('home', [], false) }}#berita" class="mobile-nav-link block px-3 py-2.5 rounded-[2px] text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Berita</a>
+            <a href="{{ route('home', [], false) }}#galeri" class="mobile-nav-link block px-3 py-2.5 rounded-[2px] text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Galeri</a>
+            <a href="{{ route('home', [], false) }}#kontak" class="mobile-nav-link block px-3 py-2.5 rounded-[2px] text-sm font-semibold text-white hover:bg-[#9e6f54] active:bg-[#835841]">Kontak</a>
         </div>
     </header>
 
     <!-- CONTENT ALERTS -->
     @if(session('success'))
         <div class="max-w-7xl mx-auto px-4 mt-4">
-            <div class="bg-emerald-600 border border-emerald-500 text-white px-4 py-3 rounded-xl flex items-center justify-between shadow-sm">
+            <div class="bg-emerald-600 border border-emerald-500 text-white px-4 py-3 rounded-[2px] flex items-center justify-between shadow-sm">
                 <div class="flex items-center gap-2 text-xs sm:text-sm">
                     <i class="fa-solid fa-circle-check text-white text-base"></i>
                     <span class="font-medium">{{ session('success') }}</span>
@@ -206,7 +217,7 @@
 
     @if(session('error'))
         <div class="max-w-7xl mx-auto px-4 mt-4">
-            <div class="bg-rose-600 border border-rose-500 text-white px-4 py-3 rounded-xl flex items-center justify-between shadow-sm">
+            <div class="bg-rose-600 border border-rose-500 text-white px-4 py-3 rounded-[2px] flex items-center justify-between shadow-sm">
                 <div class="flex items-center gap-2 text-xs sm:text-sm">
                     <i class="fa-solid fa-triangle-exclamation text-white text-base"></i>
                     <span class="font-medium">{{ session('error') }}</span>
@@ -228,7 +239,7 @@
                 <!-- Col 1: About -->
                 <div>
                     <div class="flex items-center gap-3 mb-4">
-                        <div class="w-9 h-9 rounded-lg bg-primary p-0.5 flex items-center justify-center shadow shrink-0">
+                        <div class="w-9 h-9 rounded-[2px] bg-primary p-0.5 flex items-center justify-center shadow shrink-0">
                             <img src="/images/logo.png" alt="Logo SD N TUNGGALJAYA 2" class="w-full h-full object-contain">
                         </div>
                         <span class="text-white font-extrabold text-lg">SD N TUNGGALJAYA 2</span>
@@ -253,13 +264,13 @@
                 <!-- Col 3: Role Info -->
                 <div>
                     <h3 class="text-white font-bold text-sm mb-4 border-l-4 border-secondary pl-3">Akses Sistem</h3>
-                    <div class="bg-[#2a170f] p-4 rounded-xl border border-[#6d4330] text-xs leading-relaxed space-y-2.5">
+                    <div class="bg-[#2a170f] p-4 rounded-[2px] border border-[#6d4330] text-xs leading-relaxed space-y-2.5">
                         <div class="flex items-center gap-2 text-[#f5e5da]">
-                            <span class="w-2.5 h-2.5 rounded-full bg-primary shrink-0"></span>
+                            <span class="w-2.5 h-2.5 rounded-[2px] bg-primary shrink-0"></span>
                             <span><strong>Role Guest:</strong> Akses penuh profil & pengumuman.</span>
                         </div>
                         <div class="flex items-center gap-2 text-[#f5e5da]">
-                            <span class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0"></span>
+                            <span class="w-2.5 h-2.5 rounded-[2px] bg-secondary shrink-0"></span>
                             <span><strong>Role Operator:</strong> Panel kelola konten.</span>
                         </div>
                         <div class="pt-1">

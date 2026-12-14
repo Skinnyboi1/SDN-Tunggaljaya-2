@@ -1,8 +1,8 @@
 {
-    "exported_at": "03 Sep 2026, 06:42:33 WIB",
+    "exported_at": "12 Dec 2026, 04:01:53 WIB",
     "output_dir": "C:\\laragon\\www\\Tunggaljaya\\docs",
-    "pages_count": 4,
-    "posts_count": 3,
+    "pages_count": 3,
+    "posts_count": 2,
     "pages": [
         {
             "type": "Home Page",
@@ -18,11 +18,6 @@
             "type": "Berita / Pengumuman",
             "url": "/berita/tim-pramuka-sdn-tunggaljaya-2-meraih-juara-umum-lomba-regu",
             "file": "berita/tim-pramuka-sdn-tunggaljaya-2-meraih-juara-umum-lomba-regu/index.html"
-        },
-        {
-            "type": "Berita / Pengumuman",
-            "url": "/berita/peluncuran-program-literasi-digital-extrakulikuler-coding",
-            "file": "berita/peluncuran-program-literasi-digital-extrakulikuler-coding/index.html"
         }
     ],
     "status": "success"

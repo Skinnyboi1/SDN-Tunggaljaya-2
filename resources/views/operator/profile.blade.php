@@ -5,7 +5,7 @@
 
 @section('content')
 
-<div class="max-w-4xl bg-secondary text-white p-5 sm:p-8 rounded-2xl border border-[#9e6f54] shadow-xl space-y-6">
+<div class="max-w-4xl bg-secondary text-white p-5 sm:p-8 rounded-[2px] border border-[#9e6f54] shadow-xl space-y-6">
     
     <div>
         <h2 class="text-lg sm:text-xl font-bold text-white">Form Pengeditan Profil Sekolah</h2>
@@ -24,15 +24,15 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                     <label class="block text-xs font-bold text-primary mb-1">Nama Sekolah</label>
-                    <input type="text" name="name" value="{{ old('name', $profile->name) }}" required class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    <input type="text" name="name" value="{{ old('name', $profile->name) }}" required class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
                 </div>
                 <div>
                     <label class="block text-xs font-bold text-primary mb-1">NPSN</label>
-                    <input type="text" name="npsn" value="{{ old('npsn', $profile->npsn) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    <input type="text" name="npsn" value="{{ old('npsn', $profile->npsn) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
                 </div>
                 <div>
                     <label class="block text-xs font-bold text-primary mb-1">Akreditasi</label>
-                    <input type="text" name="akreditasi" value="{{ old('akreditasi', $profile->akreditasi ?? 'B') }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    <input type="text" name="akreditasi" value="{{ old('akreditasi', $profile->akreditasi ?? 'B') }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
                 </div>
             </div>
         </div>
@@ -45,17 +45,17 @@
 
             <div>
                 <label class="block text-xs font-bold text-primary mb-1">Visi Sekolah</label>
-                <textarea name="vision" rows="2" class="w-full p-3.5 sm:p-4 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">{{ old('vision', $profile->vision) }}</textarea>
+                <textarea name="vision" rows="2" class="w-full p-3.5 sm:p-4 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">{{ old('vision', $profile->vision) }}</textarea>
             </div>
 
             <div>
                 <label class="block text-xs font-bold text-primary mb-1">Misi Sekolah (Satu misi per baris/line)</label>
-                <textarea name="mission_text" rows="5" class="w-full p-3.5 sm:p-4 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm font-mono text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">{{ old('mission_text', is_array($profile->mission) ? implode("\n", $profile->mission) : '') }}</textarea>
+                <textarea name="mission_text" rows="5" class="w-full p-3.5 sm:p-4 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm font-mono text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">{{ old('mission_text', is_array($profile->mission) ? implode("\n", $profile->mission) : '') }}</textarea>
             </div>
 
             <div>
                 <label class="block text-xs font-bold text-primary mb-1">Sejarah & Gambaran Umum Sekolah</label>
-                <textarea name="history" rows="3" class="w-full p-3.5 sm:p-4 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">{{ old('history', $profile->history) }}</textarea>
+                <textarea name="history" rows="3" class="w-full p-3.5 sm:p-4 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">{{ old('history', $profile->history) }}</textarea>
             </div>
         </div>
 
@@ -68,42 +68,42 @@
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
                     <label class="block text-xs font-bold text-primary mb-1">Jumlah Siswa</label>
-                    <input type="number" name="student_count" value="{{ old('student_count', $profile->student_count) }}" required class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    <input type="number" name="student_count" value="{{ old('student_count', $profile->student_count) }}" required class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
                 </div>
                 <div>
                     <label class="block text-xs font-bold text-primary mb-1">Jumlah Guru/Staf</label>
-                    <input type="number" name="teacher_count" value="{{ old('teacher_count', $profile->teacher_count) }}" required class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    <input type="number" name="teacher_count" value="{{ old('teacher_count', $profile->teacher_count) }}" required class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
                 </div>
                 <div>
                     <label class="block text-xs font-bold text-primary mb-1">Jumlah Rombel/Kelas</label>
-                    <input type="number" name="class_count" value="{{ old('class_count', $profile->class_count) }}" required class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    <input type="number" name="class_count" value="{{ old('class_count', $profile->class_count) }}" required class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
                 </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                     <label class="block text-xs font-bold text-primary mb-1">Nomor Telepon / WhatsApp</label>
-                    <input type="text" name="phone" value="{{ old('phone', $profile->phone) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    <input type="text" name="phone" value="{{ old('phone', $profile->phone) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
                 </div>
                 <div>
                     <label class="block text-xs font-bold text-primary mb-1">Email Sekolah</label>
-                    <input type="email" name="email" value="{{ old('email', $profile->email) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    <input type="email" name="email" value="{{ old('email', $profile->email) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
                 </div>
             </div>
 
             <div>
                 <label class="block text-xs font-bold text-primary mb-1">Alamat Lengkap</label>
-                <input type="text" name="address" value="{{ old('address', $profile->address) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                <input type="text" name="address" value="{{ old('address', $profile->address) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
             </div>
 
             <div>
                 <label class="block text-xs font-bold text-primary mb-1">Google Maps Embed URL</label>
-                <input type="text" name="map_url" value="{{ old('map_url', $profile->map_url) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-xl text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                <input type="text" name="map_url" value="{{ old('map_url', $profile->map_url) }}" class="w-full px-4 py-2.5 bg-[#9e6f54] border border-[#835841] rounded-[2px] text-base sm:text-sm text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
             </div>
         </div>
 
         <div class="pt-4 flex justify-end">
-            <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-primary hover:bg-primary-200 text-secondary-950 font-extrabold text-sm shadow-md transition flex items-center justify-center gap-2">
+            <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-[2px] bg-primary hover:bg-primary-200 text-secondary-950 font-extrabold text-sm shadow-md transition flex items-center justify-center gap-2">
                 <i class="fa-solid fa-floppy-disk text-secondary"></i> Simpan Perubahan Profil
             </button>
         </div>
